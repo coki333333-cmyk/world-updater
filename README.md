@@ -19,9 +19,15 @@ Right below that, there are Save to PC" and "Load from PC." I honestly highly re
 
 The extension scans imported profiles for dangerous external links, but do not trust the safeguard 100%. Always check the JS code before importing. The extension has no real restrictions, so please be careful.
 
-## Tools
-Basically, an extension inside an extension. Click on the "+ Import" button and select a valid .js tool file. Examples are in the GitHub link (I will add them later, please be patient!).
+### RECOMMENDED
+I added a RPG based profile, you may check it [here!](https://github.com/coki333333-cmyk/world-updater-examples/blob/profiles/wu_profile_scriptpowerlevel.json)
 
+## Tools
+Basically, an extension inside an extension. Click on the "+ Import" button and select a valid .js tool file.
+[The files are going to be updated and added constantly here](https://github.com/coki333333-cmyk/world-updater-examples/tree/main)
+
+### RECOMMENDED TOOL(S)
+[My RP tools](https://github.com/coki333333-cmyk/world-updater-examples/blob/main/myrptoolsmin.js)
 ## API
 - Use current connection profile: If checked, the extension uses the AI you are already connected to in SillyTavern. Using a cloud AI shouldn't be a problem unless you pay per request instead of per token.
 - API URL: Shown when the box above is unchecked. It points to your localhost or any OpenAI-compatible link.
