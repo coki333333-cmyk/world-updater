@@ -1,17 +1,19 @@
 # World Updater (an extension I made out of boredom)
-Please don't treat me like a super professional dev
+please don't treat me like a super professional dev
 
-Also, before reading this, please jump to the IMPORTANT CONSIDERATIONS section at the bottom of the text!
+also, before reading this, please jump to the IMPORTANT CONSIDERATIONS section at the bottom of the text!
 
-Below is everything you need to know, going from the top to the bottom of the extension's UI. But first, there are few screenshots (ill add more i think)
+below is everything you need to know, going from the top to the bottom of the extension's UI. but first, there are few screenshots (ill add more i think)
 
 ## Screenshots
-A simple time tracker
+a simple time tracker
 
 ![img1](https://github.com/coki333333-cmyk/world-updater/blob/imgs/2026-12-06_02-45-16_screenshot.png?raw=true)
 
 
 ![img1](https://github.com/coki333333-cmyk/world-updater/blob/imgs/2026-12-06_02-45-30_screenshot.png?raw=true)
+
+notes: this is a [sillytavern](https://github.com/sillytavern/SillyTavern) extension
 
 ## Show init. messages
 The very first checkbox inside the extension. Unchecking it stops the startup popup messages from appearing every time you launch SillyTavern.
@@ -253,10 +255,38 @@ In this section, I will write a guide on what you have to do for each prompt blo
 
 ---
 
-# IMPORTANT CONSIDERATIONS
-This extension is 100% free and open-source. You have no obligation to credit me or pay for this, though you can follow me on Reddit! =)
+# LLM
+i strongly recommend using local LLM over cloud's if you have at least 8 gb of ram and use linux. (youre probably thinking that you need a very powerful pc to run an LLM. actually, you don't need to get a very powerful pc to use local LLM.)
 
-Please do not blindly trust any `.js` tool or code. Be careful with what you write or load in JS. This extension has no safeguards to stop you from running bad code, so please be extremely careful.
+my LG425 laptop specs:
+
+CPU: i3-2330M
+
+RAM: 4+4 DDR3 (8GB)
+
+GPU: Mesa Intel(R) HD Graphics 3000
+
+what i've run: [google_gemma-4-E4B-it-Q3_K_M](https://huggingface.co/bartowski/google_gemma-4-E4B-it-GGUF/blob/main/google_gemma-4-E4B-it-Q3_K_M.gguf)
+
+however, i don't use windows. i use arch linux + window manager JWM. instead of traditional swap, i use zram. (12GB of Zram)
+
+```
+free -h
+               total        used        free      shared  buff/cache   available
+Mem:           7.7Gi       5.5Gi       1.3Gi       535Mi       1.9Gi       2.2Gi
+Swap:           11Gi       628Mi        10Gi
+```
+
+if you're using windows 10 or 11 on a similar or older pc, i doubt *just* a little you'll be able to run LLM, worth trying tho.
+
+i use [koboldcpp](https://github.com/LostRuins/koboldcpp/releases/tag/v1.125.1). specifically koboldcpp-linux-x64-oldpc (because my laptop is very old)
+
+ill eventually show examples of how would you use LLM to world updater. ^^
+
+# IMPORTANT CONSIDERATIONS
+this extension is 100% free and open-source. you have no obligation to credit me or pay for this, though you can follow me on reddit! =)
+
+please do not blindly trust any `.js` tool or code. be careful with what you write or load in JS. this extension has no safeguards to stop you from running any code, so please be extremely careful.
 
 *Made with love by Kuki!* 
 *クキ☆が☆心☆を☆込めて☆作った!*
