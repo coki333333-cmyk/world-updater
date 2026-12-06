@@ -32,7 +32,7 @@ The extension scans imported profiles for dangerous external links, but do not t
 ### RECOMMENDED
 I added a RPG based profile, you may check it [here!](https://github.com/coki333333-cmyk/world-updater-examples/blob/profiles/wu_profile_scriptpowerlevel.json)
 
-Here's an example of time tracking in JS in [here](https://github.com/coki333333-cmyk/world-updater-examples/blob/profiles/wu_profile_time.json)
+Here's an example of time tracking in JS in [here](https://github.com/coki333333-cmyk/world-updater-examples/blob/profiles/wu_profile_time__imported_.json)
 
 ## Tools
 Basically, an extension inside an extension. Click on the "+ Import" button and select a valid .js tool file.
