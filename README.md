@@ -22,12 +22,16 @@ The extension scans imported profiles for dangerous external links, but do not t
 ### RECOMMENDED
 I added a RPG based profile, you may check it [here!](https://github.com/coki333333-cmyk/world-updater-examples/blob/profiles/wu_profile_scriptpowerlevel.json)
 
+Here's an example of time tracking in JS in [here](https://github.com/coki333333-cmyk/world-updater-examples/blob/profiles/wu_profile_time.json)
+
 ## Tools
 Basically, an extension inside an extension. Click on the "+ Import" button and select a valid .js tool file.
 [The files are going to be updated and added constantly here](https://github.com/coki333333-cmyk/world-updater-examples/tree/main)
 
-### RECOMMENDED TOOL(S)
+### RECOMMENDED TOOLS
 [My RP tools](https://github.com/coki333333-cmyk/world-updater-examples/blob/main/myrptoolsmin.js)
+[Silly Timezone](https://github.com/coki333333-cmyk/world-updater-examples/blob/main/minsillytimezone.js)
+
 ## API
 - Use current connection profile: If checked, the extension uses the AI you are already connected to in SillyTavern. Using a cloud AI shouldn't be a problem unless you pay per request instead of per token.
 - API URL: Shown when the box above is unchecked. It points to your localhost or any OpenAI-compatible link.
