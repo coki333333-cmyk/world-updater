@@ -3,7 +3,15 @@ Please don't treat me like a super professional dev
 
 Also, before reading this, please jump to the IMPORTANT CONSIDERATIONS section at the bottom of the text!
 
-Below is everything you need to know, going from the top to the bottom of the extension's UI.
+Below is everything you need to know, going from the top to the bottom of the extension's UI. But first, there are few screenshots (ill add more i think)
+
+## Screenshots
+A simple time tracker
+
+![img1](https://github.com/coki333333-cmyk/world-updater/blob/imgs/2026-12-06_02-45-16_screenshot.png?raw=true)
+
+
+![img1](https://github.com/coki333333-cmyk/world-updater/blob/imgs/2026-12-06_02-45-30_screenshot.png?raw=true)
 
 ## Show init. messages
 The very first checkbox inside the extension. Unchecking it stops the startup popup messages from appearing every time you launch SillyTavern.
