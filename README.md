@@ -283,6 +283,44 @@ i use [koboldcpp](https://github.com/LostRuins/koboldcpp/releases/tag/v1.125.1).
 
 ill eventually show examples of how would you use LLM to world updater. ^^
 
+# CRITICAL BUG FOUND
+## 1
+rev 1a > If user imported an invalid .JS, the extension would simply hide its pop-up and save it into user's profile anyway, causing the extension to trigger the same error every time user open a chat or open/reload SillyTavern
+```
+          if (typeof $toolWrapper !== 'undefined') {
+            $toolWrapper.hide();
+          }
+        }
+      }
+      if (nameChanged) {
+        saveSettingsDebounced();
+      }
+```
+
+rev 1b fixes that:
+```
+          
+          if (typeof $toolWrapper !== 'undefined') {
+            $toolWrapper.remove();
+          }
+          $(`#wu_tool_m_${index}`).remove();
+          
+          p.custom_tools.splice(index, 1);
+          
+          const newPopped = new Set();
+          for (let idx of poppedOutTools) {
+            if (idx > index) newPopped.add(idx - 1);
+            else if (idx < index) newPopped.add(idx);
+          }
+          poppedOutTools.clear();
+          newPopped.forEach(idx => poppedOutTools.add(idx));
+          
+          index--;
+          nameChanged = true;
+```
+### info
+inside `async function Loadtools() {` line 405 to 426 (Sublime Text)
+
 # IMPORTANT CONSIDERATIONS
 this extension is 100% free and open-source. you have no obligation to credit me or pay for this, though you can follow me on reddit! =)
 
