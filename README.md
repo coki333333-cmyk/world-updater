@@ -321,6 +321,26 @@ rev 1b fixes that:
 ### info
 inside `async function Loadtools() {` line 405 to 426 (Sublime Text)
 
+## 2
+Messages from user was triggering after world updater's chain, it's not a critical bug but whatever duh
+since it's a bug in the same day as the previous, i keep the rev as '1b'
+
+```
+// before ai
+  eventSource.on(event_types.MESSAGE_SENT, async () => {
+    const settings = extensionSettings[MODULE_NAME];
+```
+
+fix:
+```
+// before ai
+  eventSource.on(event_types.USER_MESSAGE_RENDERED, async () => {
+    const settings = extensionSettings[MODULE_NAME];
+```
+
+### info
+line 3532 (Sublime Text)
+
 # IMPORTANT CONSIDERATIONS
 this extension is 100% free and open-source. you have no obligation to credit me or pay for this, though you can follow me on reddit! =)
 
