@@ -34,6 +34,8 @@ I added a RPG based profile, you may check it [here!](https://github.com/coki333
 
 Here's an example of time tracking in JS in [here](https://github.com/coki333333-cmyk/world-updater-examples/blob/profiles/wu_profile_time__imported_.json)
 
+Another tracker, but now you use a secondary AI to track locations! [It is still unfinished and in test, but works and you may test it](https://github.com/coki333333-cmyk/world-updater-examples/blob/profiles/wu_profile_location_tracker.json)
+
 ## Tools
 Basically, an extension inside an extension. Click on the "+ Import" button and select a valid .js tool file.
 [The files are going to be updated and added constantly here](https://github.com/coki333333-cmyk/world-updater-examples/tree/main)
