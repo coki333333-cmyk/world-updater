@@ -255,7 +255,7 @@ In this section, I will write a guide on what you have to do for each prompt blo
 
 ---
 
-# LLM
+# LLM + connect online API to localhost
 i strongly recommend using local LLM over cloud's if you have at least 8 gb of ram and use linux. (youre probably thinking that you need a very powerful pc to run an LLM. actually, you don't need to get a very powerful pc to use local LLM.)
 
 my LG425 laptop specs:
@@ -270,18 +270,22 @@ what i've run: [google_gemma-4-E4B-it-Q3_K_M](https://huggingface.co/bartowski/g
 
 however, i don't use windows. i use arch linux + window manager JWM. instead of traditional swap, i use zram. (12GB of Zram)
 
-```
-free -h
-               total        used        free      shared  buff/cache   available
-Mem:           7.7Gi       5.5Gi       1.3Gi       535Mi       1.9Gi       2.2Gi
-Swap:           11Gi       628Mi        10Gi
-```
-
 if you're using windows 10 or 11 on a similar or older pc, i doubt *just* a little you'll be able to run LLM, worth trying tho.
 
 i use [koboldcpp](https://github.com/LostRuins/koboldcpp/releases/tag/v1.125.1). specifically koboldcpp-linux-x64-oldpc (because my laptop is very old)
 
-ill eventually show examples of how would you use LLM to world updater. ^^
+## Connect an online api to localhost
+if you really dont have a good computer, and dont want to spend money on expensive models just to use the world updater, and dont want to constantly switch between profile connections, theres another option, that is hosting online api directly to localhost.
+
+i created a python script specifically for this situation BUUUT, i personally think there're safer alternatives.
+
+im not asking you to trust me, currently the script isn't unsafe, but it may not work correctly depending of your  OS/distro
+
+im just one single person working on this project and unfortunately i dont have anyone helping me with coding or testing so i have no betatesters. =(
+
+script: https://github.com/coki333333-cmyk/online2local
+
+the dependencies are inside the .txt requires, im too lazy to give better instructions and honestly whatever i dont even think this project is going to be famous my english skills are simply vanishing while i write that anyway thats all 
 
 # CRITICAL BUG FOUND
 ## 1
