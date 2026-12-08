@@ -348,7 +348,7 @@ line 3532 (Sublime Text)
 # IMPORTANT CONSIDERATIONS
 this extension is 100% free and open-source. you have no obligation to credit me or pay for this, though you can follow me on reddit! =)
 
-please do not blindly trust any `.js` tool or code. be careful with what you write or load in JS. this extension has no safeguards to stop you from running any code, so please be extremely careful.
+please do not blindly trust any JS tool or code. be careful with what you write or load in JS. this extension has no safeguards to stop you from running any code, so please be extremely careful.
 
 *Made with love by Kuki!* 
 *クキ☆が☆心☆を☆込めて☆作った!*
